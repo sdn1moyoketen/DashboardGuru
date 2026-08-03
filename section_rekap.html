@@ -1,0 +1,104 @@
+<div id="rekap" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Rekap & Cetak Laporan</div>
+                <div class="card-body">
+                    <form id="formRekap">
+                        <div class="row g-2">
+                            <div class="col-md-6 mb-2">
+                                <label class="form-label">Pilih Kelas</label>
+                                <select class="form-select dropdown-kelas" id="inputRekapKelas" required>
+                                    <option value="Semua">Semua Kelas</option>
+                                </select>
+                                <small class="text-muted" id="hintKelasRekap"></small>
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <label class="form-label">Jenis Data</label>
+                                <select class="form-select" id="inputRekapJenis" required onchange="onJenisRekapChange()">
+                                    <option value="">-- Pilih --</option>
+                                    <option value="Absensi">Rekap Absensi</option>
+                                    <option value="Nilai">Rekap Nilai</option>
+                                    <option value="Jurnal">Rekap Jurnal</option>
+                                    <option value="Siswa">Data Lengkap Siswa</option>
+                                    <option value="OrangTua">Data Orang Tua</option>
+                                    <option value="CatatanSiswa">Catatan Perkembangan Siswa</option>
+                                    <option value="TugasSiswa">Tugas Siswa</option>
+                                    <option value="Piket">Jadwal Piket</option>
+                                    <option value="RefleksiMingguan">Refleksi Mingguan</option>
+                                    <option value="Inventaris">Inventaris Kelas</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-2" id="areaRekapPeriodeSwitcher">
+                            <label class="form-label">Periode</label>
+                            <div class="btn-group w-100" role="group">
+                                <input type="radio" class="btn-check" name="modeRekap" id="modeRekapBulanan" value="bulanan" checked onchange="toggleModeRekap()">
+                                <label class="btn btn-outline-primary" for="modeRekapBulanan"><i class="fas fa-calendar"></i> Per Bulan</label>
+                                <input type="radio" class="btn-check" name="modeRekap" id="modeRekapCustom" value="custom" onchange="toggleModeRekap()">
+                                <label class="btn btn-outline-primary" for="modeRekapCustom"><i class="fas fa-calendar-week"></i> Custom Tanggal</label>
+                            </div>
+                        </div>
+
+                        <div id="areaModeBulanan">
+                            <div class="row g-2">
+                                <div class="col-7 mb-3">
+                                    <label class="form-label">Bulan</label>
+                                    <select class="form-select" id="inputRekapBulan">
+                                        <option value="1">Januari</option><option value="2">Februari</option>
+                                        <option value="3">Maret</option><option value="4">April</option>
+                                        <option value="5">Mei</option><option value="6">Juni</option>
+                                        <option value="7">Juli</option><option value="8">Agustus</option>
+                                        <option value="9">September</option><option value="10">Oktober</option>
+                                        <option value="11">November</option><option value="12">Desember</option>
+                                    </select>
+                                </div>
+                                <div class="col-5 mb-3">
+                                    <label class="form-label">Tahun</label>
+                                    <select class="form-select" id="inputRekapTahun"></select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="areaModeCustom" style="display:none;">
+                            <div class="row g-2">
+                                <div class="col-md-6 mb-3"><label class="form-label">Dari Tanggal</label><input type="date" class="form-control" id="inputRekapMulai"></div>
+                                <div class="col-md-6 mb-3"><label class="form-label">Sampai Tanggal</label><input type="date" class="form-control" id="inputRekapAkhir"></div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary fw-bold w-100 py-2" onclick="previewRekap()"><i class="fas fa-search"></i> Tampilkan Preview</button>
+                    </form>
+
+                    <div id="areaPreviewContainer" class="mt-4" style="display:none;">
+                        <hr>
+                        <h5 class="text-center mb-3" id="previewTitle">Hasil Preview</h5>
+
+                        
+                        <div id="previewPivotAbsensi" style="display:none;">
+                            <div class="alert alert-info py-2"><i class="fas fa-info-circle"></i> <span id="previewPivotInfo"></span></div>
+                            <div class="table-responsive" style="max-height:60vh; overflow:auto;">
+                                <table class="table table-sm table-bordered text-center mb-0" id="pivotTable" style="font-size:0.8rem; min-width:600px;">
+                                    <thead class="table-dark sticky-top" id="pivotHead"></thead>
+                                    <tbody id="pivotBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        
+                        <div class="table-responsive mb-3" id="previewTableStandard" style="display:none;">
+                            <table class="table table-bordered table-striped text-center">
+                                <thead class="table-dark" id="previewHead"></thead>
+                                <tbody id="previewBody"></tbody>
+                            </table>
+                        </div>
+                        <div id="previewTableGrouped" class="mb-3"></div>
+
+                        <div class="row g-2 mt-3">
+                            <div class="col-md-6"><button class="btn btn-warning fw-bold text-dark w-100 py-2" onclick="printRekapBrowser()"><i class="fas fa-print"></i> Print / Simpan PDF</button></div>
+                            <div class="col-md-6"><button class="btn btn-success fw-bold w-100 py-2" onclick="downloadExcelRekap()"><i class="fas fa-file-excel"></i> Unduh CSV (Lokal)</button></div>
+                        </div>
+                        <div id="areaLinkCetak" class="mt-3 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>

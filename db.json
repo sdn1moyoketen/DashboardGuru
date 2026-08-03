@@ -1,0 +1,2652 @@
+{
+  "siswa": [],
+  "guru": [],
+  "mapel": [
+    {
+      "id": "mapel_1",
+      "kode": "IND",
+      "nama": "Bahasa Indonesia",
+      "kkm": 75
+    },
+    {
+      "id": "mapel_2",
+      "kode": "MAT",
+      "nama": "Matematika",
+      "kkm": 70
+    },
+    {
+      "id": "mapel_3",
+      "kode": "IPA",
+      "nama": "Ilmu Pengetahuan Alam",
+      "kkm": 72
+    },
+    {
+      "id": "mapel_4",
+      "kode": "IPS",
+      "nama": "Ilmu Pengetahuan Sosial",
+      "kkm": 75
+    },
+    {
+      "id": "mapel_5",
+      "kode": "PPN",
+      "nama": "Pendidikan Pancasila",
+      "kkm": 75
+    },
+    {
+      "id": "mapel_6",
+      "kode": "PJK",
+      "nama": "Pendidikan Jasmani Olahraga Kesehatan",
+      "kkm": 75
+    },
+    {
+      "id": "mapel_7",
+      "kode": "SBD",
+      "nama": "Seni Budaya dan Prakarya",
+      "kkm": 75
+    },
+    {
+      "id": "mapel_8",
+      "kode": "ING",
+      "nama": "Bahasa Inggris",
+      "kkm": 70
+    }
+  ],
+  "jadwal": [
+    {
+      "id": "j_senin_1",
+      "hari": "Senin",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_5",
+        "mapel_1"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "09:30"
+    },
+    {
+      "id": "j_senin_2",
+      "hari": "Senin",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_2"
+      ],
+      "jamMulai": "10:00",
+      "jamSelesai": "12:00"
+    },
+    {
+      "id": "j_selasa_1",
+      "hari": "Selasa",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_3",
+        "mapel_8"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "10:00"
+    },
+    {
+      "id": "j_selasa_2",
+      "hari": "Selasa",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_7"
+      ],
+      "jamMulai": "10:30",
+      "jamSelesai": "12:00"
+    },
+    {
+      "id": "j_rabu_1",
+      "hari": "Rabu",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_2",
+        "mapel_1"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "10:00"
+    },
+    {
+      "id": "j_kamis_1",
+      "hari": "Kamis",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_6"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "09:30"
+    },
+    {
+      "id": "j_kamis_2",
+      "hari": "Kamis",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_4"
+      ],
+      "jamMulai": "10:00",
+      "jamSelesai": "12:00"
+    },
+    {
+      "id": "j_jumat_1",
+      "hari": "Jumat",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_5"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "09:00"
+    },
+    {
+      "id": "j_sabtu_1",
+      "hari": "Sabtu",
+      "kelas": "Kelas 4B",
+      "mapelIds": [
+        "mapel_7"
+      ],
+      "jamMulai": "07:00",
+      "jamSelesai": "10:30"
+    }
+  ],
+  "absensi": [
+    {
+      "id": "absen_1",
+      "tanggal": "2026-07-06",
+      "kelas": "Kelas 4B",
+      "records": [
+        {
+          "siswaId": "siswa_1",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_2",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_3",
+          "status": "S"
+        },
+        {
+          "siswaId": "siswa_4",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_5",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_6",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_7",
+          "status": "I"
+        },
+        {
+          "siswaId": "siswa_8",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_9",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_10",
+          "status": "H"
+        }
+      ],
+      "keterangan": "Upacara bendera berjalan khidmat. Citra sakit demam, Gita izin acara keluarga.",
+      "createdAt": "2026-07-06T12:00:00Z"
+    },
+    {
+      "id": "absen_2",
+      "tanggal": "2026-07-07",
+      "kelas": "Kelas 4B",
+      "records": [
+        {
+          "siswaId": "siswa_1",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_2",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_3",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_4",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_5",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_6",
+          "status": "A"
+        },
+        {
+          "siswaId": "siswa_7",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_8",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_9",
+          "status": "H"
+        },
+        {
+          "siswaId": "siswa_10",
+          "status": "H"
+        }
+      ],
+      "keterangan": "Fajar tidak masuk tanpa keterangan.",
+      "createdAt": "2026-07-07T12:00:00Z"
+    }
+  ],
+  "nilai": [
+    {
+      "id": "nilai_1",
+      "tanggal": "2026-07-06",
+      "kelas": "Kelas 4B",
+      "mapelId": "mapel_2",
+      "kategori": "UH",
+      "bab": "Bab 1: Bilangan Cacah Besar",
+      "tujuanPembelajaran": "Siswa dapat membaca dan menulis bilangan cacah besar sampai 100.000",
+      "bentukAsesmen": "Tes Tulis",
+      "records": [
+        {
+          "siswaId": "siswa_1",
+          "nilai": 85
+        },
+        {
+          "siswaId": "siswa_2",
+          "nilai": 78
+        },
+        {
+          "siswaId": "siswa_3",
+          "nilai": 0
+        },
+        {
+          "siswaId": "siswa_4",
+          "nilai": 90
+        },
+        {
+          "siswaId": "siswa_5",
+          "nilai": 88
+        },
+        {
+          "siswaId": "siswa_6",
+          "nilai": 65
+        },
+        {
+          "siswaId": "siswa_7",
+          "nilai": 0
+        },
+        {
+          "siswaId": "siswa_8",
+          "nilai": 82
+        },
+        {
+          "siswaId": "siswa_9",
+          "nilai": 95
+        },
+        {
+          "siswaId": "siswa_10",
+          "nilai": 72
+        }
+      ],
+      "createdAt": "2026-07-06T13:00:00Z"
+    }
+  ],
+  "jurnal": [
+    {
+      "id": "jurnal_1",
+      "tanggal": "2026-07-06",
+      "jam": "1-2",
+      "kelas": "Kelas 4B",
+      "mapelId": "mapel_5",
+      "materi": "Makna sila-sila Pancasila dan penerapannya dalam kehidupan sehari-hari.",
+      "hambatan": "Beberapa siswa masih sulit membedakan penerapan Sila ke-2 dan Sila ke-5.",
+      "solusi": "Memberikan contoh konkrit berupa gambar aktivitas sehari-hari.",
+      "createdAt": "2026-07-06T09:30:00Z"
+    },
+    {
+      "id": "jurnal_2",
+      "tanggal": "2026-07-06",
+      "jam": "3-4",
+      "kelas": "Kelas 4B",
+      "mapelId": "mapel_2",
+      "materi": "Latihan soal membaca bilangan cacah besar dan Ulangan Harian 1.",
+      "hambatan": "Siswa lambat menyelesaikan soal cerita.",
+      "solusi": "Membimbing cara memahami kata kunci dalam soal cerita.",
+      "createdAt": "2026-07-06T12:00:00Z"
+    }
+  ],
+  "tugas": [
+    {
+      "id": "tugas_1",
+      "tanggal": "2026-07-06",
+      "kelas": "Kelas 4B",
+      "mapelId": "mapel_1",
+      "judulTugas": "Membuat karangan singkat tentang liburan sekolah",
+      "batasKumpul": "2026-07-10",
+      "keterangan": "Panjang karangan minimal 3 paragraf, ditulis di buku tugas.",
+      "records": [
+        {
+          "siswaId": "siswa_1",
+          "status": "Selesai",
+          "nilai": 85
+        },
+        {
+          "siswaId": "siswa_2",
+          "status": "Selesai",
+          "nilai": 80
+        },
+        {
+          "siswaId": "siswa_3",
+          "status": "Belum"
+        },
+        {
+          "siswaId": "siswa_4",
+          "status": "Selesai",
+          "nilai": 90
+        },
+        {
+          "siswaId": "siswa_5",
+          "status": "Selesai",
+          "nilai": 88
+        },
+        {
+          "siswaId": "siswa_6",
+          "status": "Belum"
+        },
+        {
+          "siswaId": "siswa_7",
+          "status": "Belum"
+        },
+        {
+          "siswaId": "siswa_8",
+          "status": "Selesai",
+          "nilai": 75
+        },
+        {
+          "siswaId": "siswa_9",
+          "status": "Selesai",
+          "nilai": 92
+        },
+        {
+          "siswaId": "siswa_10",
+          "status": "Selesai",
+          "nilai": 80
+        }
+      ],
+      "createdAt": "2026-07-06T14:00:00Z"
+    }
+  ],
+  "catatan": [
+    {
+      "id": "catatan_1",
+      "tanggal": "2026-07-06",
+      "kelas": "Kelas 4B",
+      "records": [
+        {
+          "siswaId": "siswa_4",
+          "catatan": "Membantu merapikan meja guru tanpa diminta.",
+          "kategori": "Positif",
+          "tindakLanjut": "Diberikan pujian di depan kelas untuk memotivasi yang lain."
+        },
+        {
+          "siswaId": "siswa_6",
+          "catatan": "Sering mengobrol saat penjelasan pelajaran matematika.",
+          "kategori": "Negatif",
+          "tindakLanjut": "Ditegur secara personal dan dipindahkan tempat duduknya."
+        }
+      ],
+      "createdAt": "2026-07-06T14:30:00Z"
+    }
+  ],
+  "piket": [
+    {
+      "id": "p_1",
+      "hari": "Senin",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_1",
+        "siswa_2",
+        "siswa_3"
+      ],
+      "areaTugas": "Menyapu lantai, membersihkan kaca jendela",
+      "keterangan": "Pastikan pintu dikunci setelah selesai."
+    },
+    {
+      "id": "p_2",
+      "hari": "Selasa",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_4",
+        "siswa_5",
+        "siswa_6"
+      ],
+      "areaTugas": "Merapikan meja-kursi, menghapus papan tulis",
+      "keterangan": "Kosongkan tempat sampah kelas."
+    },
+    {
+      "id": "p_3",
+      "hari": "Rabu",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_7",
+        "siswa_8",
+        "siswa_9"
+      ],
+      "areaTugas": "Menyiram tanaman kelas, menyapu lantai",
+      "keterangan": "Tanaman di depan kelas disiram secukupnya."
+    },
+    {
+      "id": "p_4",
+      "hari": "Kamis",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_10",
+        "siswa_1",
+        "siswa_4"
+      ],
+      "areaTugas": "Mengepel lantai, membersihkan debu meja",
+      "keterangan": "Gunakan cairan pel aroma lavender."
+    },
+    {
+      "id": "p_5",
+      "hari": "Jumat",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_2",
+        "siswa_3",
+        "siswa_5"
+      ],
+      "areaTugas": "Merapikan pojok baca, menyapu teras",
+      "keterangan": "Buku-buku dirapikan berdasarkan kategori."
+    },
+    {
+      "id": "p_6",
+      "hari": "Sabtu",
+      "kelas": "Kelas 4B",
+      "siswaIds": [
+        "siswa_6",
+        "siswa_7",
+        "siswa_8",
+        "siswa_9",
+        "siswa_10"
+      ],
+      "areaTugas": "Kerja bakti mingguan bersama",
+      "keterangan": "Semua anggota piket wajib berpartisipasi."
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi_1",
+      "tanggal": "2026-07-09",
+      "kelas": "Kelas 4B",
+      "minggu": 1,
+      "bulan": "Juli",
+      "tahun": 2026,
+      "hambatan": "Siswa masih beradaptasi dengan jadwal kelas baru dan beberapa materi kurikulum merdeka.",
+      "solusi": "Mengadakan ice breaking di sela-sela mengajar agar siswa tidak jenuh.",
+      "rencanaTindakLanjut": "Berdiskusi dengan guru kelas paralel mengenai metode pengajaran materi pancasila.",
+      "createdAt": "2026-07-09T08:00:00Z"
+    }
+  ],
+  "inventaris": [
+    {
+      "id": "inv_1",
+      "tanggal": "2026-07-01",
+      "kelas": "Kelas 4B",
+      "barang": "Papan Tulis Whiteboard",
+      "jumlah": 1,
+      "kondisi": "Baik",
+      "sumber": "BOS",
+      "tahun": "2024",
+      "keterangan": "Kondisi masih mulus dan bersih.",
+      "createdAt": "2026-07-01T12:00:00Z"
+    },
+    {
+      "id": "inv_2",
+      "tanggal": "2026-07-01",
+      "kelas": "Kelas 4B",
+      "barang": "Meja Guru",
+      "jumlah": 1,
+      "kondisi": "Baik",
+      "sumber": "BOS",
+      "tahun": "2023",
+      "keterangan": "Bahan kayu jati.",
+      "createdAt": "2026-07-01T12:00:00Z"
+    },
+    {
+      "id": "inv_3",
+      "tanggal": "2026-07-01",
+      "kelas": "Kelas 4B",
+      "barang": "Kursi Siswa",
+      "jumlah": 30,
+      "kondisi": "Baik",
+      "sumber": "BOS",
+      "tahun": "2023",
+      "keterangan": "Kombinasi kayu dan besi.",
+      "createdAt": "2026-07-01T12:00:00Z"
+    },
+    {
+      "id": "inv_4",
+      "tanggal": "2026-07-05",
+      "kelas": "Kelas 4B",
+      "barang": "Kipas Angin Dinding",
+      "jumlah": 2,
+      "kondisi": "Rusak Ringan",
+      "sumber": "Hibah Paguyuban",
+      "tahun": "2025",
+      "keterangan": "Satu kipas berbunyi bising saat dinyalakan.",
+      "createdAt": "2026-07-05T12:00:00Z"
+    },
+    {
+      "id": "inv_5",
+      "tanggal": "2026-07-05",
+      "kelas": "Kelas 4B",
+      "barang": "Sapu Ijuk",
+      "jumlah": 4,
+      "kondisi": "Rusak Berat",
+      "sumber": "Iuran Kelas",
+      "tahun": "2025",
+      "keterangan": "Satu gagang sapu patah.",
+      "createdAt": "2026-07-05T12:00:00Z"
+    }
+  ],
+  "tabungan": [],
+  "setting": {
+    "appName": "SDN 1 Moyoketen",
+    "namaSekolah": "SD NEGERI 1 MOYOKETEN",
+    "alamat": "Moyoketen, Boyolangu, Tulungagung, Jawa Timur",
+    "namaGuru": "BUDI SANTOSO, S.Pd.",
+    "nipGuru": "19850312 201001 1 005",
+    "namaKepsek": "Dra. SITI RAHAYU, M.Pd.",
+    "nipKepsek": "19680514 199303 2 003",
+    "kelasWali": "Kelas 4B",
+    "temaWarna": "Hijau",
+    "tempatTtd": "Tulungagung",
+    "tahunPelajaran": "2026/2027",
+    "themeMode": "light",
+    "lastUpdated": 1785689765173
+  },
+  "credentials": {
+    "username": "Ervin",
+    "passwordHash": "qwerty123"
+  },
+  "usersList": [
+    {
+      "id": "user_admin",
+      "nama": "Administrator Sekolah",
+      "username": "Ervin",
+      "email": "sdn1moyoketen@gmail.com",
+      "passwordHash": "$2b$10$JDjgJMHj8EE/w8TRglXWiu84pHyIYcsH9r/zMrgFrBfIL4ykXNu6u",
+      "role": "admin",
+      "status": "aktif",
+      "createdAt": "2026-07-12T07:17:40.831Z",
+      "updatedAt": "2026-07-12T07:17:40.831Z",
+      "lastLogin": "2026-08-03T02:23:54.712Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log_1785737501870_cld4b",
+      "timestamp": "2026-08-03T06:11:41.870Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785735772418_fiqcs",
+      "timestamp": "2026-08-03T05:42:52.418Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "EXPORT_EXCEL",
+      "details": "Export tabel siswa",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785735764351_iyfx8",
+      "timestamp": "2026-08-03T05:42:44.351Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785735692346_pdlwu",
+      "timestamp": "2026-08-03T05:41:32.346Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "EXPORT_EXCEL",
+      "details": "Export tabel siswa",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785735688133_aopmz",
+      "timestamp": "2026-08-03T05:41:28.133Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785725177143_zxu8g",
+      "timestamp": "2026-08-03T02:46:17.143Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "EXPORT_EXCEL",
+      "details": "Export tabel siswa",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785725116294_ippyf",
+      "timestamp": "2026-08-03T02:45:16.294Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "EXPORT_EXCEL",
+      "details": "Export tabel siswa",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785725100640_hvqyr",
+      "timestamp": "2026-08-03T02:45:00.640Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "EXPORT_EXCEL",
+      "details": "Export tabel siswa",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785725095692_vz0l2",
+      "timestamp": "2026-08-03T02:44:55.692Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785725030201_fk3lt",
+      "timestamp": "2026-08-03T02:43:50.201Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785724655271_hhvov",
+      "timestamp": "2026-08-03T02:37:35.271Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785724374049_zkimi",
+      "timestamp": "2026-08-03T02:32:54.049Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785723834712_z1hj6",
+      "timestamp": "2026-08-03T02:23:54.712Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785689807291_2bzx6",
+      "timestamp": "2026-08-02T16:56:47.291Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "DELETE_USER",
+      "details": "Menghapus akun pengguna: Budi Santoso, S.Pd. (@guru)",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785689765177_zkvay",
+      "timestamp": "2026-08-02T16:56:05.177Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Ubah Pengaturan Sistem: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785689758771_vp0nm",
+      "timestamp": "2026-08-02T16:55:58.771Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785689720279_bkqm3",
+      "timestamp": "2026-08-02T16:55:20.279Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785686821573_ku3z3",
+      "timestamp": "2026-08-02T16:07:01.573Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785686810890_jg19b",
+      "timestamp": "2026-08-02T16:06:50.890Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785686247298_6onng",
+      "timestamp": "2026-08-02T15:57:27.298Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785686240863_xbuj6",
+      "timestamp": "2026-08-02T15:57:20.863Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785686234711_px19a",
+      "timestamp": "2026-08-02T15:57:14.711Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785676858617_7blag",
+      "timestamp": "2026-08-02T13:20:58.617Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785676851420_v7au1",
+      "timestamp": "2026-08-02T13:20:51.420Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785673455944_54rgu",
+      "timestamp": "2026-08-02T12:24:15.944Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785673436385_8u2jm",
+      "timestamp": "2026-08-02T12:23:56.385Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785672690345_k07j3",
+      "timestamp": "2026-08-02T12:11:30.345Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785672440341_yk32b",
+      "timestamp": "2026-08-02T12:07:20.341Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513460386_moswu",
+      "timestamp": "2026-07-31T15:57:40.386Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513451827_izadw",
+      "timestamp": "2026-07-31T15:57:31.827Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149666_92bqe",
+      "timestamp": "2026-07-31T15:52:29.666Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149650_2wm3m",
+      "timestamp": "2026-07-31T15:52:29.650Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149485_vjoj9",
+      "timestamp": "2026-07-31T15:52:29.485Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149472_63e2d",
+      "timestamp": "2026-07-31T15:52:29.472Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149277_z8tml",
+      "timestamp": "2026-07-31T15:52:29.277Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149263_9wst1",
+      "timestamp": "2026-07-31T15:52:29.263Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149077_fqikr",
+      "timestamp": "2026-07-31T15:52:29.077Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513149060_t4fw0",
+      "timestamp": "2026-07-31T15:52:29.060Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148890_9zjn8",
+      "timestamp": "2026-07-31T15:52:28.890Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148876_xqbsi",
+      "timestamp": "2026-07-31T15:52:28.876Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148681_gdc60",
+      "timestamp": "2026-07-31T15:52:28.681Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148665_js9nj",
+      "timestamp": "2026-07-31T15:52:28.665Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148497_my4h2",
+      "timestamp": "2026-07-31T15:52:28.497Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148479_14nxg",
+      "timestamp": "2026-07-31T15:52:28.479Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148327_ltixl",
+      "timestamp": "2026-07-31T15:52:28.327Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148313_7749s",
+      "timestamp": "2026-07-31T15:52:28.313Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148161_h8ij5",
+      "timestamp": "2026-07-31T15:52:28.161Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513148144_kyj32",
+      "timestamp": "2026-07-31T15:52:28.144Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147978_xzudx",
+      "timestamp": "2026-07-31T15:52:27.978Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147963_05rcp",
+      "timestamp": "2026-07-31T15:52:27.963Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147808_klfsv",
+      "timestamp": "2026-07-31T15:52:27.808Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147794_2ickk",
+      "timestamp": "2026-07-31T15:52:27.794Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147616_tpi8o",
+      "timestamp": "2026-07-31T15:52:27.616Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147601_allgq",
+      "timestamp": "2026-07-31T15:52:27.601Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147435_zv2np",
+      "timestamp": "2026-07-31T15:52:27.435Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147421_2evqb",
+      "timestamp": "2026-07-31T15:52:27.421Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147259_a6kac",
+      "timestamp": "2026-07-31T15:52:27.259Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147245_25huw",
+      "timestamp": "2026-07-31T15:52:27.245Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147082_aus8w",
+      "timestamp": "2026-07-31T15:52:27.082Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513147046_1u52n",
+      "timestamp": "2026-07-31T15:52:27.046Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146781_xjk35",
+      "timestamp": "2026-07-31T15:52:26.781Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146764_ufcn3",
+      "timestamp": "2026-07-31T15:52:26.764Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146592_2h38n",
+      "timestamp": "2026-07-31T15:52:26.592Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146578_8y25r",
+      "timestamp": "2026-07-31T15:52:26.578Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146398_efj99",
+      "timestamp": "2026-07-31T15:52:26.398Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146381_254t5",
+      "timestamp": "2026-07-31T15:52:26.382Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146214_qe96t",
+      "timestamp": "2026-07-31T15:52:26.215Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146200_zf14h",
+      "timestamp": "2026-07-31T15:52:26.200Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513146012_xpd5h",
+      "timestamp": "2026-07-31T15:52:26.012Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145995_gt9a0",
+      "timestamp": "2026-07-31T15:52:25.995Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145680_ex62m",
+      "timestamp": "2026-07-31T15:52:25.680Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145666_mnend",
+      "timestamp": "2026-07-31T15:52:25.666Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145491_pwapv",
+      "timestamp": "2026-07-31T15:52:25.491Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145475_vynzw",
+      "timestamp": "2026-07-31T15:52:25.475Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145269_upsp5",
+      "timestamp": "2026-07-31T15:52:25.269Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145250_rf08h",
+      "timestamp": "2026-07-31T15:52:25.250Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145093_vdp6p",
+      "timestamp": "2026-07-31T15:52:25.093Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513145080_sk7n1",
+      "timestamp": "2026-07-31T15:52:25.080Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144896_nzs3g",
+      "timestamp": "2026-07-31T15:52:24.896Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144882_wngnl",
+      "timestamp": "2026-07-31T15:52:24.882Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144708_8akg8",
+      "timestamp": "2026-07-31T15:52:24.708Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144695_sw999",
+      "timestamp": "2026-07-31T15:52:24.695Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144544_f0ikf",
+      "timestamp": "2026-07-31T15:52:24.544Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144530_vt8h5",
+      "timestamp": "2026-07-31T15:52:24.530Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144349_0t72r",
+      "timestamp": "2026-07-31T15:52:24.349Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144334_zi22t",
+      "timestamp": "2026-07-31T15:52:24.334Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144175_tqhtj",
+      "timestamp": "2026-07-31T15:52:24.175Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144159_no8fw",
+      "timestamp": "2026-07-31T15:52:24.160Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144034_b9n6m",
+      "timestamp": "2026-07-31T15:52:24.034Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513144018_0m06a",
+      "timestamp": "2026-07-31T15:52:24.018Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143872_yyqwh",
+      "timestamp": "2026-07-31T15:52:23.872Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143858_kgdy9",
+      "timestamp": "2026-07-31T15:52:23.858Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143686_uaxlz",
+      "timestamp": "2026-07-31T15:52:23.686Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143672_zhy9y",
+      "timestamp": "2026-07-31T15:52:23.672Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143504_ei0fy",
+      "timestamp": "2026-07-31T15:52:23.504Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143487_f6oow",
+      "timestamp": "2026-07-31T15:52:23.487Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143302_phpav",
+      "timestamp": "2026-07-31T15:52:23.302Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143289_h4i57",
+      "timestamp": "2026-07-31T15:52:23.289Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143107_s82c0",
+      "timestamp": "2026-07-31T15:52:23.107Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513143095_4573t",
+      "timestamp": "2026-07-31T15:52:23.095Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142937_31xcj",
+      "timestamp": "2026-07-31T15:52:22.937Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142924_h9zlv",
+      "timestamp": "2026-07-31T15:52:22.924Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142760_kz9ly",
+      "timestamp": "2026-07-31T15:52:22.760Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142748_kdetj",
+      "timestamp": "2026-07-31T15:52:22.748Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142575_yygvx",
+      "timestamp": "2026-07-31T15:52:22.575Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142562_4xur8",
+      "timestamp": "2026-07-31T15:52:22.562Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142409_3s629",
+      "timestamp": "2026-07-31T15:52:22.409Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142395_2b7f8",
+      "timestamp": "2026-07-31T15:52:22.395Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142238_fngqp",
+      "timestamp": "2026-07-31T15:52:22.238Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142226_ugu45",
+      "timestamp": "2026-07-31T15:52:22.226Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142036_7i8cn",
+      "timestamp": "2026-07-31T15:52:22.036Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513142023_gsmwo",
+      "timestamp": "2026-07-31T15:52:22.023Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141842_osijx",
+      "timestamp": "2026-07-31T15:52:21.842Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141824_sbqio",
+      "timestamp": "2026-07-31T15:52:21.824Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141655_lisrg",
+      "timestamp": "2026-07-31T15:52:21.655Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141639_omc7u",
+      "timestamp": "2026-07-31T15:52:21.639Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141448_3ut3a",
+      "timestamp": "2026-07-31T15:52:21.448Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141435_xjgg9",
+      "timestamp": "2026-07-31T15:52:21.435Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141270_i45he",
+      "timestamp": "2026-07-31T15:52:21.270Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141257_svp5p",
+      "timestamp": "2026-07-31T15:52:21.257Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141087_5fxb0",
+      "timestamp": "2026-07-31T15:52:21.087Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513141072_ccewt",
+      "timestamp": "2026-07-31T15:52:21.072Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140873_z718w",
+      "timestamp": "2026-07-31T15:52:20.873Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140859_uo574",
+      "timestamp": "2026-07-31T15:52:20.859Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140686_mimya",
+      "timestamp": "2026-07-31T15:52:20.686Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140671_j8m7n",
+      "timestamp": "2026-07-31T15:52:20.671Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140500_z9gxe",
+      "timestamp": "2026-07-31T15:52:20.500Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140487_lnm15",
+      "timestamp": "2026-07-31T15:52:20.487Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140329_rjybo",
+      "timestamp": "2026-07-31T15:52:20.329Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140316_1pqa1",
+      "timestamp": "2026-07-31T15:52:20.316Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140134_x1nto",
+      "timestamp": "2026-07-31T15:52:20.134Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513140119_jdlzs",
+      "timestamp": "2026-07-31T15:52:20.119Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139951_b3i6t",
+      "timestamp": "2026-07-31T15:52:19.951Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139935_r3dl4",
+      "timestamp": "2026-07-31T15:52:19.935Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139776_7udba",
+      "timestamp": "2026-07-31T15:52:19.776Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139763_d0nir",
+      "timestamp": "2026-07-31T15:52:19.763Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139569_ky2yx",
+      "timestamp": "2026-07-31T15:52:19.569Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139555_ae25q",
+      "timestamp": "2026-07-31T15:52:19.555Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139423_9jrlk",
+      "timestamp": "2026-07-31T15:52:19.423Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139406_rmi89",
+      "timestamp": "2026-07-31T15:52:19.406Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139222_zz0gg",
+      "timestamp": "2026-07-31T15:52:19.222Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139207_6nnip",
+      "timestamp": "2026-07-31T15:52:19.207Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139037_yc450",
+      "timestamp": "2026-07-31T15:52:19.037Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513139023_ibs02",
+      "timestamp": "2026-07-31T15:52:19.023Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138858_5c5m6",
+      "timestamp": "2026-07-31T15:52:18.858Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138843_cibpo",
+      "timestamp": "2026-07-31T15:52:18.843Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138662_twvks",
+      "timestamp": "2026-07-31T15:52:18.662Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138647_m6rq5",
+      "timestamp": "2026-07-31T15:52:18.647Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138471_voc8n",
+      "timestamp": "2026-07-31T15:52:18.471Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138457_2ubsp",
+      "timestamp": "2026-07-31T15:52:18.457Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138274_ih248",
+      "timestamp": "2026-07-31T15:52:18.274Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138261_yerl1",
+      "timestamp": "2026-07-31T15:52:18.261Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138088_enozs",
+      "timestamp": "2026-07-31T15:52:18.088Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513138075_ztptx",
+      "timestamp": "2026-07-31T15:52:18.075Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137903_vpo02",
+      "timestamp": "2026-07-31T15:52:17.903Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137890_3wr99",
+      "timestamp": "2026-07-31T15:52:17.890Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137701_vrdpf",
+      "timestamp": "2026-07-31T15:52:17.701Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137685_ldhaj",
+      "timestamp": "2026-07-31T15:52:17.685Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137516_32c3c",
+      "timestamp": "2026-07-31T15:52:17.516Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137502_j68kk",
+      "timestamp": "2026-07-31T15:52:17.502Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137308_2d2yo",
+      "timestamp": "2026-07-31T15:52:17.308Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137293_a8yqh",
+      "timestamp": "2026-07-31T15:52:17.293Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137100_842t4",
+      "timestamp": "2026-07-31T15:52:17.100Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513137088_36u3s",
+      "timestamp": "2026-07-31T15:52:17.088Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136930_7jb0b",
+      "timestamp": "2026-07-31T15:52:16.930Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136917_bgwt7",
+      "timestamp": "2026-07-31T15:52:16.917Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136743_j2rde",
+      "timestamp": "2026-07-31T15:52:16.743Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136729_ihjis",
+      "timestamp": "2026-07-31T15:52:16.729Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136578_p2w58",
+      "timestamp": "2026-07-31T15:52:16.578Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136561_fjq07",
+      "timestamp": "2026-07-31T15:52:16.561Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136371_gbouh",
+      "timestamp": "2026-07-31T15:52:16.371Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136356_qeevv",
+      "timestamp": "2026-07-31T15:52:16.356Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136181_hpmww",
+      "timestamp": "2026-07-31T15:52:16.181Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513136163_xij3s",
+      "timestamp": "2026-07-31T15:52:16.163Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135998_btkq4",
+      "timestamp": "2026-07-31T15:52:15.998Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135986_ja1bb",
+      "timestamp": "2026-07-31T15:52:15.986Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135789_fwzga",
+      "timestamp": "2026-07-31T15:52:15.789Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135774_uhc1s",
+      "timestamp": "2026-07-31T15:52:15.774Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135609_o28ty",
+      "timestamp": "2026-07-31T15:52:15.609Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135596_41im5",
+      "timestamp": "2026-07-31T15:52:15.596Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135421_d54he",
+      "timestamp": "2026-07-31T15:52:15.421Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135408_zls4r",
+      "timestamp": "2026-07-31T15:52:15.408Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135234_xl9xd",
+      "timestamp": "2026-07-31T15:52:15.234Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135222_2me6e",
+      "timestamp": "2026-07-31T15:52:15.222Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135061_z348d",
+      "timestamp": "2026-07-31T15:52:15.061Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513135047_3e0u4",
+      "timestamp": "2026-07-31T15:52:15.047Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134840_v5t6b",
+      "timestamp": "2026-07-31T15:52:14.840Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134822_d0ub5",
+      "timestamp": "2026-07-31T15:52:14.822Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134646_e6ata",
+      "timestamp": "2026-07-31T15:52:14.646Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134634_47c95",
+      "timestamp": "2026-07-31T15:52:14.634Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134478_2ea17",
+      "timestamp": "2026-07-31T15:52:14.478Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134464_5njez",
+      "timestamp": "2026-07-31T15:52:14.464Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134292_x0ojj",
+      "timestamp": "2026-07-31T15:52:14.292Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134278_bvzro",
+      "timestamp": "2026-07-31T15:52:14.278Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134120_04719",
+      "timestamp": "2026-07-31T15:52:14.120Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513134107_s88xg",
+      "timestamp": "2026-07-31T15:52:14.107Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133927_9o65m",
+      "timestamp": "2026-07-31T15:52:13.927Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133914_kuq1j",
+      "timestamp": "2026-07-31T15:52:13.914Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133775_4ia8o",
+      "timestamp": "2026-07-31T15:52:13.775Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133761_2gxz3",
+      "timestamp": "2026-07-31T15:52:13.761Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133601_22zrs",
+      "timestamp": "2026-07-31T15:52:13.601Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133584_057jt",
+      "timestamp": "2026-07-31T15:52:13.584Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133405_z700e",
+      "timestamp": "2026-07-31T15:52:13.405Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133390_60kg4",
+      "timestamp": "2026-07-31T15:52:13.390Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133221_oyjd3",
+      "timestamp": "2026-07-31T15:52:13.221Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133208_h860p",
+      "timestamp": "2026-07-31T15:52:13.208Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133039_3288n",
+      "timestamp": "2026-07-31T15:52:13.039Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513133025_wc5hp",
+      "timestamp": "2026-07-31T15:52:13.025Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132838_h57ef",
+      "timestamp": "2026-07-31T15:52:12.838Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132823_wr5uj",
+      "timestamp": "2026-07-31T15:52:12.823Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132643_qta3j",
+      "timestamp": "2026-07-31T15:52:12.643Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132628_79iri",
+      "timestamp": "2026-07-31T15:52:12.628Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132464_hvzc1",
+      "timestamp": "2026-07-31T15:52:12.464Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132449_fre5j",
+      "timestamp": "2026-07-31T15:52:12.449Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132282_rv0k7",
+      "timestamp": "2026-07-31T15:52:12.282Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132269_bmo5s",
+      "timestamp": "2026-07-31T15:52:12.269Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132097_x0pr0",
+      "timestamp": "2026-07-31T15:52:12.097Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513132085_8cu42",
+      "timestamp": "2026-07-31T15:52:12.085Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131905_x8uwc",
+      "timestamp": "2026-07-31T15:52:11.905Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131894_h79mv",
+      "timestamp": "2026-07-31T15:52:11.894Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131730_bsndk",
+      "timestamp": "2026-07-31T15:52:11.730Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131716_klp3t",
+      "timestamp": "2026-07-31T15:52:11.716Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131550_d7f1r",
+      "timestamp": "2026-07-31T15:52:11.550Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131537_p614s",
+      "timestamp": "2026-07-31T15:52:11.537Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131342_00gf1",
+      "timestamp": "2026-07-31T15:52:11.342Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513131325_840zh",
+      "timestamp": "2026-07-31T15:52:11.325Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1785513130912_9seuc",
+      "timestamp": "2026-07-31T15:52:10.912Z",
+      "username": "Ervin",
+      "role": "admin",
+      "action": "LOGIN",
+      "details": "Berhasil login ke dalam sistem",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "log_1783840672212_rj7le",
+      "timestamp": "2026-07-12T07:17:52.212Z",
+      "username": "admin",
+      "role": "admin",
+      "action": "WRITE_DATA",
+      "details": "Perbarui Data: Memperbarui konfigurasi atau database utama",
+      "ipAddress": "127.0.0.1"
+    }
+  ],
+  "backupHistory": []
+}

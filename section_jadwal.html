@@ -1,0 +1,36 @@
+<div id="jadwal" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Atur Jadwal Pelajaran</div>
+                <div class="card-body">
+                    <form id="formJadwal">
+                        <div class="mb-3">
+                            <label class="form-label">Hari</label>
+                            <select class="form-select" id="inputJadwalHari" required onchange="renderJadwalMapelCheckboxes()">
+                                <option value="">Pilih Hari</option>
+                                <option>Senin</option><option>Selasa</option><option>Rabu</option>
+                                <option>Kamis</option><option>Jumat</option><option>Sabtu</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Pilih Mata Pelajaran</label>
+                            <div id="jadwalMapelCheckboxArea" class="border rounded p-2 bg-light">
+                                <p class="text-muted mb-0 small">Pilih hari dulu, lalu centang mata pelajaran.</p>
+                            </div>
+                            <small class="text-muted">Hari dan mata pelajaran tetap bisa dipilih kapan saja. Sistem hanya mencegah jadwal yang persis sama tersimpan dua kali.</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Simpan Jadwal</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4">
+                <div class="card-header bg-secondary text-white">Daftar Jadwal Pelajaran</div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped text-center">
+                            <thead class="table-dark"><tr><th>Hari</th><th>Mata Pelajaran</th><th>Aksi</th></tr></thead>
+                            <tbody id="tableBodyJadwal"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>

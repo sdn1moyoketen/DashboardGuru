@@ -1,0 +1,19 @@
+<div id="piket" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Jadwal Piket Kelas</div>
+                <div class="card-body">
+                    <form id="formPiket">
+                        <div class="row g-2">
+                            <div class="col-md-4 mb-2"><label class="form-label">Hari</label><select class="form-select" id="inputPiketHari" required onchange="renderPiketSiswaOptions()"><option value="">Pilih Hari</option></select></div>
+                            <input type="hidden" id="inputPiketKelas">
+                            <div class="col-md-4 mb-2"><label class="form-label">Tugas / Area</label><input type="text" class="form-control" id="inputPiketArea" placeholder="Contoh: Menyapu, papan tulis"></div>
+                            <div class="col-md-4 mb-2"><label class="form-label">Keterangan</label><input type="text" class="form-control" id="inputPiketKeterangan"></div>
+                        </div>
+                        <div class="alert alert-info py-2 small"><i class="fas fa-info-circle"></i> Hari yang sudah digunakan dan siswa yang sudah masuk jadwal piket akan otomatis hilang dari pilihan agar tidak double.</div>
+                        <div id="areaPiketSiswa" class="border rounded p-2 bg-light" style="min-height:70px;"></div>
+                        <button type="submit" class="btn btn-primary w-100 mt-3"><i class="fas fa-save"></i> Simpan Jadwal Piket</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4"><div class="card-header bg-secondary text-white">Daftar Jadwal Piket</div><div class="card-body"><div class="table-responsive"><table class="table table-striped table-bordered text-center"><thead class="table-dark"><tr><th>Hari</th><th>Petugas</th><th>Tugas / Area</th><th>Keterangan</th><th>Aksi</th></tr></thead><tbody id="tableBodyPiket"></tbody></table></div></div></div>
+        </div>

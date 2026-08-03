@@ -1,0 +1,6 @@
+{
+  "name": "SDN 1 Moyoketen - Dashboard Guru",
+  "description": "Dashboard Administrasi Guru Kelas SD Negeri 1 Moyoketen untuk mengelola data siswa, mata pelajaran, jadwal, presensi, nilai, jurnal harian, tugas, catatan, tabungan siswa, piket, inventaris, dan rekapitulasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

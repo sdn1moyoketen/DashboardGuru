@@ -1,0 +1,19 @@
+<div id="tugasSiswa" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Tugas Siswa</div>
+                <div class="card-body">
+                    <form id="formTugasSiswa">
+                        <div class="row g-2">
+                            <div class="col-md-3 mb-2"><label class="form-label">Tanggal Tugas</label><input type="date" class="form-control" id="inputTugasTanggal" required></div>
+                            <div class="col-md-3 mb-2"><label class="form-label">Kelas</label><select class="form-select dropdown-kelas" id="inputTugasKelas" required></select></div>
+                            <div class="col-md-3 mb-2"><label class="form-label">Mapel</label><select class="form-select dropdown-mapel" id="inputTugasMapel" required></select></div>
+                            <div class="col-md-3 mb-2"><label class="form-label">Tanggal Kumpul</label><input type="date" class="form-control" id="inputTugasKumpul"></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Pilih Siswa</label><select class="form-select dropdown-siswa-semua" id="inputTugasSiswa" required></select><small class="text-muted">Pilih “Semua siswa di kelas” untuk input massal.</small></div>
+                            <div class="col-12 mb-2"><label class="form-label">Deskripsi Tugas</label><textarea class="form-control" id="inputTugasDeskripsi" rows="2" required></textarea></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Simpan Tugas</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4"><div class="card-header bg-secondary text-white">Daftar Tugas</div><div class="card-body"><div class="table-responsive"><table class="table table-striped table-bordered text-center"><thead class="table-dark"><tr><th>Tanggal</th><th>Kelas</th><th>Mapel</th><th>Tugas</th><th>Nama</th><th>Aksi</th></tr></thead><tbody id="tableBodyTugasSiswa"></tbody></table></div></div></div>
+        </div>

@@ -1,0 +1,24 @@
+<div id="refleksiMingguan" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Refleksi Mingguan</div>
+                <div class="card-body">
+                    <form id="formRefleksiMingguan">
+                        <div class="row g-2">
+                            <div class="col-md-3 mb-2"><label class="form-label">Tanggal</label><input type="date" class="form-control" id="inputRefleksiTanggal" required></div>
+                            <div class="col-md-3 mb-2"><label class="form-label">Kelas</label><select class="form-select dropdown-kelas" id="inputRefleksiKelas" required></select></div>
+                            <div class="col-md-2 mb-2"><label class="form-label">Minggu Ke</label><input type="number" class="form-control" id="inputRefleksiMinggu" min="1" max="6" value="1" required></div>
+                            <div class="col-md-2 mb-2"><label class="form-label">Bulan</label><select class="form-select" id="inputRefleksiBulan"><option>Januari</option><option>Februari</option><option>Maret</option><option>April</option><option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option><option>September</option><option>Oktober</option><option>November</option><option>Desember</option></select></div>
+                            <div class="col-md-2 mb-2"><label class="form-label">Tahun</label><input type="number" class="form-control" id="inputRefleksiTahun" min="2020" max="2100"></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Refleksi Kegiatan Belajar</label><textarea class="form-control" id="inputRefleksiBelajar" rows="2" placeholder="Bagaimana kegiatan belajar minggu ini?"></textarea></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Refleksi Sikap dan Perilaku</label><textarea class="form-control" id="inputRefleksiSikap" rows="2" placeholder="Bagaimana sikap/perilaku siswa minggu ini?"></textarea></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Hal Positif yang Muncul</label><textarea class="form-control" id="inputRefleksiPositif" rows="2"></textarea></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Hal yang Perlu Ditingkatkan</label><textarea class="form-control" id="inputRefleksiPerlu" rows="2"></textarea></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Rencana Tindak Lanjut</label><textarea class="form-control" id="inputRefleksiRencana" rows="2"></textarea></div>
+                            <div class="col-md-6 mb-2"><label class="form-label">Catatan Tambahan</label><textarea class="form-control" id="inputRefleksiCatatan" rows="2"></textarea></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-save"></i> Simpan Refleksi</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4"><div class="card-header bg-secondary text-white">Daftar Refleksi Mingguan</div><div class="card-body"><div class="table-responsive"><table class="table table-striped table-bordered text-center"><thead class="table-dark"><tr><th>Tanggal</th><th>Kelas</th><th>Minggu</th><th>Bulan</th><th>Hal Positif</th><th>Rencana</th><th>Aksi</th></tr></thead><tbody id="tableBodyRefleksiMingguan"></tbody></table></div></div></div>
+        </div>

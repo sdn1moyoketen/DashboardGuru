@@ -1,0 +1,45 @@
+<div id="nilai" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Input Nilai</div>
+                <div class="card-body">
+                    <div class="row mb-3 g-2">
+                        <div class="col-md-3"><input type="date" class="form-control" id="inputNilaiTanggal"></div>
+                        <div class="col-md-3"><select class="form-select dropdown-kelas" id="inputNilaiKelas"></select></div>
+                        <div class="col-md-3"><select class="form-select dropdown-mapel" id="inputNilaiMapel"></select></div>
+                        <div class="col-md-3">
+                            <select class="form-select" id="inputNilaiKategori">
+                                <option value="Tugas">Tugas</option>
+                                <option value="PH">PH (Ulangan Harian)</option>
+                                <option value="PTS">PTS</option>
+                                <option value="PAS">PAS</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn btn-info text-white w-100 mb-3" onclick="loadFormNilai()"><i class="fas fa-search"></i> Tampilkan Daftar Siswa</button>
+
+                    <form id="formNilai" style="display:none;">
+                        <div id="nilaiModeEdit" class="alert alert-warning py-2 mb-2" style="display:none;">
+                            <i class="fas fa-pencil-alt"></i> <strong>Mode Edit:</strong>
+                            <span id="nilaiModeEditMsg"></span>
+                        </div>
+                        <div class="row mb-3 p-3 bg-light border rounded g-2">
+                            <div class="col-md-4"><label class="form-label fw-bold">Bab / Materi</label><input type="text" class="form-control" id="inputNilaiBab" placeholder="Contoh: Bab 1"></div>
+                            <div class="col-md-4"><label class="form-label fw-bold">Tujuan Pembelajaran</label><input type="text" class="form-control" id="inputNilaiTujuan" placeholder="Contoh: Memahami rumus"></div>
+                            <div class="col-md-4"><label class="form-label fw-bold">Bentuk Tes</label><input type="text" class="form-control" id="inputNilaiBentuk" placeholder="Contoh: Tulis"></div>
+                        </div>
+                        <p class="text-muted small mb-2"><i class="fas fa-info-circle"></i> Siswa yang nilainya sudah tersimpan ditandai dengan badge <span class="badge bg-success">Tersimpan</span>. Kosongkan nilai jika ingin menghapus nilai siswa tersebut.</p>
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-fixed">
+                                <thead class="table-primary text-center">
+                                    <tr><th style="width:12%;">No</th><th style="width:53%;">Nama</th><th style="width:35%;">Nilai</th></tr>
+                                </thead>
+                                <tbody id="areaNilaiSiswa"></tbody>
+                            </table>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100 py-2" id="btnKirimNilai">
+                            <i class="fas fa-paper-plane"></i> <span id="btnKirimNilaiText">Kirim Nilai</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>

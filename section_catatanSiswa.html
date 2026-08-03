@@ -1,0 +1,17 @@
+<div id="catatanSiswa" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Catatan Perkembangan Siswa</div>
+                <div class="card-body">
+                    <form id="formCatatanSiswa">
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-4 mb-2"><label class="form-label">Tanggal</label><input type="date" class="form-control" id="inputCatatanTanggal" required></div>
+                            <div class="col-md-4 mb-2 d-flex align-items-end"><button type="button" class="btn btn-info text-white w-100" onclick="renderCatatanMassalForm()"><i class="fas fa-search"></i> Tampilkan Daftar Siswa</button></div>
+                        </div>
+                        <div class="alert alert-info py-2 small"><i class="fas fa-info-circle"></i> Isi hanya siswa yang memiliki catatan pada tanggal tersebut. Baris kosong tidak akan disimpan.</div>
+                        <div id="areaCatatanMassal" class="table-responsive"></div>
+                        <button type="submit" class="btn btn-primary w-100 mt-3"><i class="fas fa-save"></i> Kirim Catatan Massal</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4"><div class="card-header bg-secondary text-white">Riwayat Catatan</div><div class="card-body"><div class="table-responsive"><table class="table table-striped table-bordered text-center"><thead class="table-dark"><tr><th>Tanggal</th><th>Nama</th><th>Catatan</th><th>Aksi</th></tr></thead><tbody id="tableBodyCatatanSiswa"></tbody></table></div></div></div>
+        </div>

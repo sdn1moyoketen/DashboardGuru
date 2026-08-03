@@ -1,0 +1,43 @@
+<div id="setting" class="page-section">
+            <div class="card">
+                <div class="card-header bg-dark text-white">Pengaturan Identitas</div>
+                <div class="card-body">
+                    <form id="formSetting">
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-6"><label class="form-label">Nama Aplikasi / Nama Sekolah</label><input type="text" class="form-control" id="inputSetSekolah" placeholder="Contoh: SDN Sukamaju 1"><small class="text-muted">Nama ini akan tampil di login, sidebar, judul aplikasi, dan kop cetak.</small></div>
+                            <div class="col-md-6"><label class="form-label">Alamat</label><input type="text" class="form-control" id="inputSetAlamat"></div>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-6"><label class="form-label">Kelas Wali</label><input type="text" class="form-control" id="inputSetKelas" placeholder="Contoh: Kelas 4A" required><small class="text-muted">Kelas ini otomatis dipakai di semua fitur. Tidak perlu pilih kelas berulang.</small></div>
+                            <div class="col-md-6"><label class="form-label">Tema Warna</label><select class="form-select" id="inputSetTema"><option value="Ceria">Ceria Edukasi</option><option value="Default">Default My AdTeach</option></select><small class="text-muted">Pilihan tema tersimpan di spreadsheet dan berlaku di semua perangkat.</small></div>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-6"><label class="form-label">Nama Guru</label><input type="text" class="form-control" id="inputSetGuru"></div>
+                            <div class="col-md-6"><label class="form-label">NIP Guru</label><input type="text" class="form-control" id="inputSetNipGuru"></div>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-6"><label class="form-label">Nama Kepsek</label><input type="text" class="form-control" id="inputSetKepsek"></div>
+                            <div class="col-md-6"><label class="form-label">NIP Kepsek</label><input type="text" class="form-control" id="inputSetNipKepsek"></div>
+                        </div>
+                        <button type="submit" class="btn btn-dark"><i class="fas fa-save"></i> Simpan Identitas</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card mt-4">
+                <div class="card-header bg-secondary text-white"><i class="fas fa-key"></i> Ganti Username & Password</div>
+                <div class="card-body">
+                    <form id="formGantiCredential">
+                        <div class="row g-2 mb-2">
+                            <div class="col-md-6"><label class="form-label">Username Saat Ini</label><input type="text" class="form-control" id="inputCredUserLama"></div>
+                            <div class="col-md-6"><label class="form-label">Password Saat Ini</label><input type="password" class="form-control" id="inputCredPassLama"></div>
+                        </div>
+                        <div class="row g-2 mb-2">
+                            <div class="col-md-6"><label class="form-label">Username Baru</label><input type="text" class="form-control" id="inputCredUserBaru"></div>
+                            <div class="col-md-6"><label class="form-label">Password Baru</label><input type="password" class="form-control" id="inputCredPassBaru"></div>
+                        </div>
+                        <div class="mb-3"><label class="form-label">Konfirmasi Password Baru</label><input type="password" class="form-control" id="inputCredPassKonfirmasi"></div>
+                        <button type="submit" class="btn btn-secondary w-100 py-2"><i class="fas fa-key"></i> Simpan Perubahan</button>
+                    </form>
+                </div>
+            </div>
+        </div>

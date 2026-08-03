@@ -1,0 +1,31 @@
+<div id="absensi" class="page-section">
+            <div id="pendingAbsenArea"></div>
+            <div class="card">
+                <div class="card-header bg-dark text-white">Input Absensi</div>
+                <div class="card-body">
+                    <div class="row mb-3 g-2">
+                        <div class="col-6 col-md-4"><input type="date" class="form-control" id="inputAbsenTanggal"></div>
+                        <div class="col-6 col-md-5"><select class="form-select dropdown-kelas" id="inputAbsenKelas"></select></div>
+                        <div class="col-12 col-md-3"><button class="btn btn-info text-white w-100" onclick="loadFormAbsensi()"><i class="fas fa-search"></i> Tampilkan</button></div>
+                    </div>
+                    <div id="legendaAbsen" style="display:none;" class="mb-2 d-flex gap-2 flex-wrap">
+                        <span class="badge" style="background:#198754;padding:6px 10px;">H = Hadir</span>
+                        <span class="badge" style="background:#ffc107;color:#000;padding:6px 10px;">S = Sakit</span>
+                        <span class="badge" style="background:#0dcaf0;color:#000;padding:6px 10px;">I = Izin</span>
+                        <span class="badge" style="background:#dc3545;padding:6px 10px;">A = Alfa</span>
+                        <span class="badge" style="background:#fd7e14;padding:6px 10px;">T = Terlambat</span>
+                        <small class="text-muted align-self-center">Tap untuk ganti status</small>
+                    </div>
+                    <div id="absenModeEdit" class="alert alert-warning py-2 mb-2" style="display:none;">
+                        <i class="fas fa-pencil-alt"></i> <strong>Mode Edit:</strong>
+                        <span id="absenModeEditMsg"></span>
+                    </div>
+                    <div id="areaAbsensiSiswa"></div>
+                    <div id="formAbsensiFooter" style="display:none;">
+                        <button class="btn btn-success w-100 py-2 mt-2" onclick="kirimAbsensi()" id="btnKirimAbsen">
+                            <i class="fas fa-paper-plane"></i> <span id="btnKirimAbsenText">Kirim Absensi</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
